@@ -1,0 +1,26 @@
+# ---------------------------------------------------------------------------
+# Riftex_V2 — Python dependencies (personal prototype)
+#
+# Recommended install on Raspberry Pi OS (Bookworm, 64-bit):
+#
+#   sudo apt update
+#   sudo apt install -y python3-picamera2 python3-opencv
+#   sudo apt install -y imx500-all          # IMX500 firmware + model zoo
+#
+#   python3 -m venv --system-site-packages ~/riftex-env
+#   source ~/riftex-env/bin/activate
+#   pip install -r requirements.txt
+#
+# (--system-site-packages lets the venv see the apt-installed picamera2/opencv)
+# ---------------------------------------------------------------------------
+
+numpy>=1.24
+flask>=3.0
+pillow>=10.0
+pyserial>=3.5
+pynmea2>=1.19
+adafruit-circuitpython-vl53l0x>=4.2
+
+# NOTE: picamera2 and opencv are intentionally NOT listed here — on Raspberry
+# Pi OS they should come from apt (python3-picamera2, python3-opencv) so that
+# picamera2 matches the system libcamera libraries.
